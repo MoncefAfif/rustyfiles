@@ -4209,6 +4209,7 @@ pub const EN: &[(&str, &str)] = &[
     ("Önizleme panelinde seçilen ses dosyaları kendiliğinden oynamaya başlar", "Audio files selected in the preview pane start playing by themselves"),
     ("Klavye dili değişince göster", "Show the keyboard language when it changes"),
     ("Videoları sessiz başlat", "Start videos muted"),
+    ("Önizleme panelinde videoları sessiz başlatır. Ses dosyalarını etkilemez.", "Starts videos in the preview pane without sound. Audio files play as usual."),
     ("Önizlemede video seçildiğinde ses kapalı başlar; oynatma denetiminden açabilirsiniz", "Videos start without sound when selected in preview; you can turn sound on in the playback controls"),
     ("Klavye dili değişince (Win+Boşluk, Alt+Shift ya da başka bir yolla) yeni dilin kısa adı bir anlığına yazı imlecinin yanında, imleç bulunamazsa fare işaretçisinin yanında görünür.", "When the keyboard language changes (Win+Space, Alt+Shift or any other way), the new language's short name shows for a moment next to the text cursor, or next to the mouse pointer when the cursor cannot be found."),
     ("Sistem sesleri", "System sounds"),

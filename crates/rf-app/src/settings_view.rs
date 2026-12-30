@@ -6015,6 +6015,13 @@ fn appearance(p: &Palette, s: &Settings, cx: &mut App) -> Vec<AnyElement> {
     )));
     v.push((ag(AppearanceGroup::Preview), card(
         p,
+        L::VolumeX,
+        t!("Videoları sessiz başlat"),
+        Some(t!("Önizleme panelinde videoları sessiz başlatır. Ses dosyalarını etkilemez.")),
+        sw("preview-video-muted", p, s.preview_video_muted, |s, v| s.preview_video_muted = v),
+    )));
+    v.push((ag(AppearanceGroup::Preview), card(
+        p,
         L::Volume2,
         t!("Ses dosyaları kendiliğinden oynasın"),
         Some(t!("Önizleme panelinde seçilen ses dosyaları kendiliğinden oynamaya başlar")),
